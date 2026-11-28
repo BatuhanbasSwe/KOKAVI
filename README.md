@@ -7,6 +7,13 @@ Bu klasör, başvuru PDF'inde (`../sunum/KokAvi_Sunum.pdf`) **taahhüt edilen ü
 çalışan MVP'sidir.** Organizasyonun "başvuru PDF'inde ne yazıyorsa aynısını yapın"
 talimatı gereği, buradaki her özellik o PDF'teki bir taahhüde karşılık gelir.
 
+## Ekran görüntüleri
+
+| Bugün | Öğrenme yolu | Harita | Ders |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/bugun.png" width="200" alt="Bugün ekranı: karşılama, sıradaki ders ve günlük seri"> | <img src="docs/screenshots/ogrenme-yolu.png" width="200" alt="Duolingo tarzı öğrenme yolu, Bursa ünite 1"> | <img src="docs/screenshots/harita.png" width="200" alt="Vakıf eserleri haritası: Bursa, Konya, Hatay"> | <img src="docs/screenshots/ders.png" width="200" alt="Ulucami dersinin Merak adımı"> |
+| Sıradaki ders, günlük seri, günün eseri | Şehirlere ya da zamana göre ders yolu | İl → ilçe → eser, çevrimdışı harita | 5 adımlı ders: Merak → Bağlam → Perspektif → Egzersiz → Yansıma |
+
 ---
 
 ## Hızlı başlangıç
